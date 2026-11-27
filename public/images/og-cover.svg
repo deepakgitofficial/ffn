@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FB"/>
+      <stop offset="100%" stop-color="#CAF0F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="1050" cy="120" r="180" fill="#00b4d8" fill-opacity="0.16"/>
+  <circle cx="180" cy="540" r="140" fill="#023e8a" fill-opacity="0.10"/>
+  <rect x="88" y="88" width="1024" height="454" rx="28" fill="#FFFFFF" stroke="#E5EAF2" stroke-width="2"/>
+  <rect x="144" y="150" width="64" height="64" rx="16" fill="#023e8a"/>
+  <path d="M164 182h24M176 170v24" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <text x="230" y="192" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#001d3d">FinCompass India</text>
+  <text x="144" y="290" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700" fill="#001d3d">Discover the Right Financial</text>
+  <text x="144" y="352" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700" fill="#023e8a">Products for Your Needs</text>
+  <text x="144" y="420" font-family="Inter, Arial, sans-serif" font-size="24" fill="#667085">Compare banking, credit, loans, investments &amp; insurance options in India.</text>
+</svg>
